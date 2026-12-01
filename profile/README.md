@@ -11,10 +11,12 @@ learning Linux or Docker.<br>
 *Status: pre-release (0.9). Not yet published as a download.*
 
 **MALP**: a connection monitor for Windows. It will tell you whether a problem is at home (your
-Wi-Fi or router) or with your provider: every 3 seconds it times your router and a router in your
-provider's network, and it keeps a record of outages. It runs no speed tests. It sends nothing to
-outside servers except the routers it measures, unless you choose a public one (the one exception:
-if Cloudflare's 1.1.1.1 is within three routers of you, one probe reaches it).<br>
+Wi-Fi or router) or with your provider: every 3 seconds it will time your router and a router that
+is usually your provider's, and it will keep a record of outages. It will run no speed tests. It will
+send nothing to outside servers except the routers it measures, unless you choose a public one. The
+one exception: if Cloudflare's 1.1.1.1 is so close that a probe reaches it, that probe will get
+there, and later probes will stop a router short of where it answered until you join a network with
+a different router.<br>
 *Status: planned as an app of its own. Its connection quality and outage record already work in
 the optional network meter inside Midway.*
 
