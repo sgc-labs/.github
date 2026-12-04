@@ -5,7 +5,7 @@ you understand your own connection.
 
 ## The apps
 
-**Midway**: a one-click Tor relay for Windows. It sets up a relay on your PC, keeps it healthy and
+**Chappa'ai**: a one-click Tor relay for Windows. It sets up a relay on your PC, keeps it healthy and
 shows what it is doing in plain words, so you can help people reach the open internet without
 learning Linux or Docker.<br>
 *Status: pre-release (0.9). Not yet published as a download.*
@@ -17,12 +17,12 @@ send nothing to outside servers except the routers it measures, unless you choos
 one exception: if Cloudflare's 1.1.1.1 is so close that a probe reaches it, that probe will get
 there, and later probes will stop a router short of where it answered until you join a network with
 a different router.<br>
-*Status: planned as an app of its own. Its connection quality and outage record already work in
-the optional network meter inside Midway.*
+*Status: just started as an app of its own, with no download yet. Its connection quality and outage
+record already work in the optional network meter inside Chappa'ai.*
 
 **Puddle Jumper**: a small Windows app that will run a Snowflake proxy in the background, so anyone
 can help censored users reach Tor without running a relay or opening ports on their router.<br>
-*Status: planned.*
+*Status: early development. Not released, and no download yet.*
 
 ## How we build them
 
@@ -31,12 +31,12 @@ can help censored users reach Tor without running a relay or opening ports on th
 - **No telemetry, no accounts.** The apps don't report how you use them, and there is nothing to
   sign up for.
 - **Plain words.** Messages say what is happening and, when something is wrong, what to do next.
-- **Accessibility.** Midway follows Windows' high-contrast themes, offers a colour-blind safe
+- **Accessibility.** Chappa'ai follows Windows' high-contrast themes, offers a colour-blind safe
   palette and keeps its logo still when Windows' animation effects are off.
 
 ## Not affiliated
 
-Midway uses software from the Tor Project, and Puddle Jumper will too, but SGC Labs is not affiliated
+Chappa'ai and Puddle Jumper use software from the Tor Project, but SGC Labs is not affiliated
 with or endorsed by the Tor Project. "Tor" is a trademark of The Tor Project, Inc.
 
 The names nod to a television series. SGC Labs is an independent project and is not
