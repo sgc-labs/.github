@@ -10,19 +10,17 @@ shows what it is doing in plain words, so you can help people reach the open int
 learning Linux or Docker.<br>
 *Status: pre-release (0.9). Not yet published as a download.*
 
-**MALP**: a connection monitor for Windows. It will tell you whether a problem is at home (your
-Wi-Fi or router) or with your provider: every 3 seconds it will time your router and a router that
-is usually your provider's, and it will keep a record of outages. It will run no speed tests. It will
-send nothing to outside servers except the routers it measures, unless you choose a public one. The
-one exception: if Cloudflare's 1.1.1.1 is so close that a probe reaches it, that probe will get
-there, and later probes will stop a router short of where it answered until you join a network with
-a different router.<br>
+**MALP**: a connection monitor for Windows. When your internet plays up, it will tell you whether
+the problem is at home (your Wi-Fi or router) or with your internet provider, and it will keep a
+record of outages. It will run no speed tests. It will check only the routers between your PC and
+your provider, unless you pick a public server to check against. (Rarely, when Cloudflare's server
+is just a step or two past your provider, one of those checks can reach it.)<br>
 *Status: just started as an app of its own, with no download yet. Its connection quality and outage
 record already work in the optional network meter inside Chappa'ai.*
 
 **Puddle Jumper**: a small Windows app that will run a Snowflake proxy in the background, so anyone
 can help censored users reach Tor without running a relay or opening ports on their router.<br>
-*Status: early development. Not released, and no download yet.*
+*Status: being tested for its first release (0.9). No download yet.*
 
 ## How we build them
 
