@@ -18,9 +18,10 @@ is just a step or two past your provider, one of those checks can reach it.)<br>
 *Status: just started as an app of its own, with no download yet. Its connection quality and outage
 record already work in the optional network meter inside Chappa'ai.*
 
-**Puddle Jumper**: a small Windows app that will run a Snowflake proxy in the background, so anyone
+**Puddle Jumper**: a small Windows app that runs a Snowflake proxy in the background, so anyone
 can help censored users reach Tor without running a relay or opening ports on their router.<br>
-*Status: being tested for its first release (0.9). No download yet.*
+*Status: beta. [0.8.0 beta](https://github.com/sgc-labs/PuddleJumper/releases/tag/puddle-jumper-v0.8.0-beta)
+is out for testing; the first full release (0.9) is on its way.*
 
 ## How we build them
 
