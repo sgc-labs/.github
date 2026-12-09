@@ -26,7 +26,8 @@ is out for testing; the first full release (0.9) is on its way.*
 ## How we build them
 
 - **Free software.** Each app is, or will be, licensed under the GNU General Public License, version 3
-  or later (GPL-3.0-or-later). Its source will be published here when it is released.
+  or later (GPL-3.0-or-later). Puddle Jumper's source and the shared library's are published here;
+the other apps' will be when they are released.
 - **No telemetry, no accounts.** The apps don't report how you use them, and there is nothing to
   sign up for.
 - **Plain words.** Messages say what is happening and, when something is wrong, what to do next.
