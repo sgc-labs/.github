@@ -22,7 +22,7 @@ reach it.)<br>
 **Puddle Jumper**: a small Windows app that runs a Snowflake proxy in the background, so anyone
 can help censored users reach Tor without running a relay or opening ports on their router.<br>
 *Status: beta. [0.8.0 beta](https://github.com/sgc-labs/PuddleJumper/releases/tag/puddle-jumper-v0.8.0-beta)
-is out for testing; the first full release (0.9) is on its way.*
+is out for testing; 0.9.0, another pre-release, is next, and 1.0.0 will be the first full release.*
 
 ## How we build them
 
