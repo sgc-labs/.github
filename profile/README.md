@@ -24,7 +24,7 @@ can help censored users reach Tor without running a relay or opening ports on th
 *Status: pre-release, for testing. [0.9.0](https://github.com/sgc-labs/PuddleJumper/releases/tag/puddle-jumper-v0.9.0)
 is out; 1.0.0 will be the first full release.*
 
-## How we build them
+## What you can expect
 
 - **Free software.** Each app is, or will be, licensed under the GNU General Public License, version 3
   or later (GPL-3.0-or-later). Puddle Jumper's source and the shared library's are published here;
@@ -32,8 +32,9 @@ is out; 1.0.0 will be the first full release.*
 - **No telemetry, no accounts.** The apps don't report how you use them, and there is nothing to
   sign up for.
 - **Plain words.** Messages say what is happening and, when something is wrong, what to do next.
-- **Accessibility.** Chappa'ai follows Windows' high-contrast themes, offers a colour-blind safe
-  palette and keeps its logo still when Windows' animation effects are off.
+- **Accessibility.** Chappa'ai and Puddle Jumper follow Windows' high-contrast themes and keep their
+  logos still when Windows' animation effects are off. Puddle Jumper also follows Windows' text size
+  setting, and Chappa'ai offers colour-blind safe graph colours.
 
 ## Not affiliated
 
