@@ -19,7 +19,7 @@ routers between your PC and your provider, unless you pick a public server to ch
 reach it.)<br>
 *Status: just started, with no download yet.*
 
-**Puddle Jumper**: a small Windows app that runs a Snowflake proxy in the background, so anyone
+**[Puddle Jumper](https://github.com/sgc-labs/PuddleJumper)**: a small Windows app that runs a Snowflake proxy in the background, so anyone
 can help censored users reach Tor without running a relay or opening ports on their router.<br>
 *Status: pre-release, for testing. [0.9.0](https://github.com/sgc-labs/PuddleJumper/releases/tag/puddle-jumper-v0.9.0)
 is out; 1.0.0 will be the first full release.*
