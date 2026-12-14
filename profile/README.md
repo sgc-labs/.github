@@ -10,7 +10,7 @@ app: with it you can help people in censored countries reach the open internet w
 Linux or Docker.<br>
 *Status: pre-release (0.9). Not yet published as a download.*
 
-**MALP**: an internet speed monitor for Windows. It will show how fast your connection is running
+**[MALP](https://github.com/sgc-labs/MALP)**: an internet speed monitor for Windows. It will show how fast your connection is running
 and keep a record of outages, and when your internet plays up, it will tell you whether the problem
 is at home (your Wi-Fi or router) or with your internet provider. It will run no speed tests. It
 will count what your PC already sends and receives, and send small checks of its own only to the
@@ -27,8 +27,8 @@ is out; 1.0.0 will be the first full release.*
 ## What you can expect
 
 - **Free software.** Each app is, or will be, licensed under the GNU General Public License, version 3
-  or later (GPL-3.0-or-later). Puddle Jumper's source and the shared library's are published here;
-  the other apps' will be when they are released.
+  or later (GPL-3.0-or-later). The source of Puddle Jumper, MALP and the shared library is published
+  here; Chappa'ai's will be when it is released.
 - **No telemetry, no accounts.** The apps don't report how you use them, and there is nothing to
   sign up for.
 - **Plain words.** Messages say what is happening and, when something is wrong, what to do next.
