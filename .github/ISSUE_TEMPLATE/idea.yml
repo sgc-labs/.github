@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 SGC Labs contributors
+name: An idea
+description: Something an SGC Labs app could do, or do better
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not put anything private here. Each app does one job, so an idea that fits another app's job may be moved there."
+  - type: input
+    id: app
+    attributes:
+      label: Which app
+      description: For example Puddle Jumper.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What gets in your way
+      description: What you were trying to do, and what made it hard.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+      description: What you would like to see. A rough idea is fine.

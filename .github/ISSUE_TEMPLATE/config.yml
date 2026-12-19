@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 SGC Labs contributors
+blank_issues_enabled: true
+contact_links:
+  - name: A security problem
+    url: https://github.com/sgc-labs/sgc-shared/security/advisories/new
+    about: Report it privately, and say which repository it is about. Do not open a public issue.
