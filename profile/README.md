@@ -1,16 +1,33 @@
-# SGC Labs
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.png">
+  <img src="images/banner-light.png" alt="SGC Labs" width="100%">
+</picture>
+</p>
 
-Small, free Windows apps that help people in censored countries reach the open internet, and help you understand your own connection.
+Free Windows apps for sharing your connection with people whose internet is censored, and for keeping an eye on your own. Only Puddle Jumper has a download so far.
 
-**[Puddle Jumper](https://github.com/sgc-labs/PuddleJumper)** lets people who are censored reach the Tor network through your PC, using Snowflake. Press one button and it runs in the background.<br>
-*Pre-release. [Download it here](https://github.com/sgc-labs/PuddleJumper/releases).*
+### <a href="https://github.com/sgc-labs/PuddleJumper"><img src="images/mark-puddle-jumper.svg" alt="" width="56" align="absmiddle"></a> [Puddle Jumper](https://github.com/sgc-labs/PuddleJumper)
 
-**Chappa'ai** sets up a Tor relay on your PC and shows how it is doing, without Linux or Docker.<br>
-*In development. No download yet.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/puddle-jumper-dark.png">
+  <img src="images/puddle-jumper-light.png" alt="Puddle Jumper's window. It says: Helping 3 people. Sharing is working." width="320" align="right">
+</picture>
 
-**[MALP](https://github.com/sgc-labs/MALP)** will show how fast your connection is running, record outages, and tell you whether a fault is at home or with your internet provider.<br>
-*Just started. No download yet.*
+Lets people in censored countries reach Tor through your PC, using Snowflake. Still a pre-release.
 
-No accounts, analytics or telemetry. The apps are free software (GPL-3.0-or-later); Chappa'ai's source will be published with its first release. [How they are built](https://github.com/sgc-labs/sgc-shared/blob/main/docs/how-apps-are-built.md) says who writes the code and how it is checked.
+**[Download for Windows](https://github.com/sgc-labs/PuddleJumper/releases)**
 
-SGC Labs is not affiliated with or endorsed by the Tor Project. Tor is a trademark of The Tor Project, Inc. The apps' names nod to a television series; SGC Labs is not affiliated with it or with any film or entertainment franchise.
+### <picture><img src="images/mark-chappaai.svg" alt="" width="56" align="absmiddle"></picture> Chappa'ai
+
+Sets up a Tor relay on your PC and shows how it is doing. In development.
+
+### <a href="https://github.com/sgc-labs/MALP"><img src="images/mark-malp.svg" alt="" width="56" align="absmiddle"></a> [MALP](https://github.com/sgc-labs/MALP)
+
+Will show your internet speed and record outages. Only just started.
+
+<br clear="all">
+
+<sub>No accounts, analytics or telemetry. Free software, GPL-3.0-or-later; Chappa'ai's source comes with its first release. [How the apps are built](https://github.com/sgc-labs/sgc-shared/blob/main/docs/how-apps-are-built.md).</sub>
+
+<sub>Not affiliated with or endorsed by the Tor Project, or with the television series the names nod to. Tor is a trademark of The Tor Project, Inc.</sub>
