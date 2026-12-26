@@ -14,7 +14,7 @@ Free Windows apps for sharing your connection with people whose internet is cens
   <img src="images/puddle-jumper-light.png" alt="Puddle Jumper's window. It says: Helping 3 people. Sharing is working." width="320" align="right">
 </picture>
 
-Lets people in censored countries reach Tor through your PC, using Snowflake. Still a pre-release.
+Lets people in censored countries reach Tor through your PC, using Snowflake. It runs a Snowflake proxy in the background, so you don't need to keep a browser open. Still a pre-release.
 
 **[Download for Windows](https://github.com/sgc-labs/PuddleJumper/releases)**
 
